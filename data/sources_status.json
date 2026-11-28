@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:57:51Z",
+ "updated": "2026-11-28T22:30:00Z",
  "sources": [
   {
    "id": "hifide",
@@ -7,8 +7,8 @@
    "ok": true,
    "feed": "https://www.hifi.de/feed",
    "items": 100,
-   "reviews": 5,
-   "new": 2,
+   "reviews": 6,
+   "new": 1,
    "error": null
   },
   {
@@ -27,7 +27,7 @@
    "ok": true,
    "feed": "https://www.lite-magazin.de/feed/",
    "items": 10,
-   "reviews": 2,
+   "reviews": 1,
    "new": 0,
    "error": null
   },
@@ -98,7 +98,7 @@
    "feed": "https://www.whathifi.com/feeds/all",
    "items": 50,
    "reviews": 3,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -127,8 +127,8 @@
    "ok": true,
    "feed": "https://www.audiosciencereview.com/forum/index.php?forums/-/index.rss",
    "items": 20,
-   "reviews": 4,
-   "new": 2,
+   "reviews": 2,
+   "new": 1,
    "error": null
   },
   {
@@ -149,7 +149,7 @@
    "items": 0,
    "reviews": 0,
    "new": 0,
-   "error": "URLError: <urlopen error [Errno 113] No route to host>"
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "id": "headfi",
@@ -157,19 +157,19 @@
    "ok": true,
    "feed": "https://www.head-fi.org/forums/-/index.rss",
    "items": 50,
-   "reviews": 0,
-   "new": 0,
+   "reviews": 1,
+   "new": 1,
    "error": null
   },
   {
    "id": "headphonesty",
    "name": "Headphonesty",
-   "ok": false,
-   "feed": null,
-   "items": 0,
-   "reviews": 0,
+   "ok": true,
+   "feed": "https://www.headphonesty.com/feed/",
+   "items": 24,
+   "reviews": 1,
    "new": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "error": null
   }
  ]
 }

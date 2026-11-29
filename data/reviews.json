@@ -1,7 +1,50 @@
 {
-"updated": "2026-11-29T13:21:52Z",
-"count": 524,
+"updated": "2026-11-29T22:40:47Z",
+"count": 526,
 "reviews": [
+{
+"id": "9029bd6e3044a4f5",
+"title": "Jean-Michel Jarre - 50th Anniversary Edition of Oxygène: A review of the CD, vinyl, and Dolby Atmos version, the best Dolby Atmos mix of 2026?",
+"product": "Jean-Michel Jarre",
+"productKey": "jean michel jarre",
+"url": "https://www.audiosciencereview.com/forum/index.php?threads/jean-michel-jarre-50th-anniversary-edition-of-oxyg%C3%A8ne-a-review-of-the-cd-vinyl-and-dolby-atmos-version-the-best-dolby-atmos-mix-of-2026.74726/",
+"source": "Audio Science Review",
+"sourceId": "asr",
+"lang": "en",
+"date": "2026-11-29T22:38:32Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Hello, To mark the 50th anniversary of Oxygène , a reissue is available featuring a remastered version based on the new mastering from the original analog tapes by Miles Showell and Jean-Michel Jarre at Abbey Road Studios in London. For the CD, this remastering rebalances the …"
+},
+{
+"id": "4fe3fb4699a9f09b",
+"title": "Philips 65OLED911/12 – Entertainment-Titan in 65 Zoll",
+"product": "Philips 65OLED911/12",
+"productKey": "philips 65oled911 12",
+"url": "https://www.lite-magazin.de/2026/11/philips-65oled911-12-entertainment-titan-in-65-zoll/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-11-29T17:00:27Z",
+"category": "kopfhoerer_overear",
+"brand": "Philips",
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [
+"Kabellos",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
 {
 "id": "3ce5e7ce3dded74f",
 "title": "Sennheiser HD 490 Pro Headphone Review",

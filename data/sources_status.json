@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:30:00Z",
+ "updated": "2026-11-29T13:21:52Z",
  "sources": [
   {
    "id": "hifide",
@@ -97,19 +97,19 @@
    "ok": true,
    "feed": "https://www.whathifi.com/feeds/all",
    "items": 50,
-   "reviews": 3,
-   "new": 0,
+   "reviews": 5,
+   "new": 2,
    "error": null
   },
   {
    "id": "stereophile",
    "name": "Stereophile",
-   "ok": true,
-   "feed": "https://www.stereophile.com/rss.xml",
-   "items": 10,
-   "reviews": 1,
+   "ok": false,
+   "feed": null,
+   "items": 0,
+   "reviews": 0,
    "new": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "soundstage",
@@ -127,8 +127,8 @@
    "ok": true,
    "feed": "https://www.audiosciencereview.com/forum/index.php?forums/-/index.rss",
    "items": 20,
-   "reviews": 2,
-   "new": 1,
+   "reviews": 7,
+   "new": 3,
    "error": null
   },
   {
@@ -157,19 +157,19 @@
    "ok": true,
    "feed": "https://www.head-fi.org/forums/-/index.rss",
    "items": 50,
-   "reviews": 1,
-   "new": 1,
+   "reviews": 0,
+   "new": 0,
    "error": null
   },
   {
    "id": "headphonesty",
    "name": "Headphonesty",
-   "ok": true,
-   "feed": "https://www.headphonesty.com/feed/",
-   "items": 24,
-   "reviews": 1,
+   "ok": false,
+   "feed": null,
+   "items": 0,
+   "reviews": 0,
    "new": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:24:54Z",
+ "updated": "2026-12-01T06:52:07Z",
  "sources": [
   {
    "id": "hifide",
@@ -8,7 +8,7 @@
    "feed": "https://www.hifi.de/feed",
    "items": 100,
    "reviews": 6,
-   "new": 5,
+   "new": 0,
    "error": null
   },
   {
@@ -58,7 +58,7 @@
    "feed": "https://www.stereo.de/rss.xml",
    "items": 50,
    "reviews": 13,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "feed": "https://www.fidelity-magazin.de/feed/",
    "items": 10,
    "reviews": 3,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -98,7 +98,7 @@
    "feed": "https://www.whathifi.com/feeds/all",
    "items": 50,
    "reviews": 6,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -126,9 +126,9 @@
    "name": "Audio Science Review",
    "ok": true,
    "feed": "https://www.audiosciencereview.com/forum/index.php?forums/-/index.rss",
-   "items": 20,
-   "reviews": 4,
-   "new": 0,
+   "items": 19,
+   "reviews": 5,
+   "new": 1,
    "error": null
   },
   {
@@ -137,8 +137,8 @@
    "ok": true,
    "feed": "https://darko.audio/feed/",
    "items": 16,
-   "reviews": 3,
-   "new": 0,
+   "reviews": 4,
+   "new": 1,
    "error": null
   },
   {
@@ -157,8 +157,8 @@
    "ok": true,
    "feed": "https://www.head-fi.org/forums/-/index.rss",
    "items": 50,
-   "reviews": 0,
-   "new": 0,
+   "reviews": 1,
+   "new": 1,
    "error": null
   },
   {

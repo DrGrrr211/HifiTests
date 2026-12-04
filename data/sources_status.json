@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:09:14Z",
+ "updated": "2026-12-04T13:53:54Z",
  "sources": [
   {
    "id": "hifide",
@@ -7,8 +7,8 @@
    "ok": true,
    "feed": "https://www.hifi.de/feed",
    "items": 100,
-   "reviews": 7,
-   "new": 1,
+   "reviews": 9,
+   "new": 2,
    "error": null
   },
   {
@@ -17,8 +17,8 @@
    "ok": true,
    "feed": "https://www.lowbeats.de/feed/",
    "items": 10,
-   "reviews": 1,
-   "new": 0,
+   "reviews": 2,
+   "new": 1,
    "error": null
   },
   {
@@ -28,7 +28,7 @@
    "feed": "https://www.lite-magazin.de/feed/",
    "items": 10,
    "reviews": 2,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -57,7 +57,7 @@
    "ok": true,
    "feed": "https://www.stereo.de/rss.xml",
    "items": 50,
-   "reviews": 12,
+   "reviews": 10,
    "new": 0,
    "error": null
   },
@@ -97,19 +97,19 @@
    "ok": true,
    "feed": "https://www.whathifi.com/feeds/all",
    "items": 50,
-   "reviews": 2,
-   "new": 1,
+   "reviews": 1,
+   "new": 0,
    "error": null
   },
   {
    "id": "stereophile",
    "name": "Stereophile",
-   "ok": true,
-   "feed": "https://www.stereophile.com/rss.xml",
-   "items": 10,
-   "reviews": 1,
-   "new": 1,
-   "error": null
+   "ok": false,
+   "feed": null,
+   "items": 0,
+   "reviews": 0,
+   "new": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "soundstage",
@@ -127,8 +127,8 @@
    "ok": true,
    "feed": "https://www.audiosciencereview.com/forum/index.php?forums/-/index.rss",
    "items": 20,
-   "reviews": 4,
-   "new": 1,
+   "reviews": 6,
+   "new": 4,
    "error": null
   },
   {
@@ -158,7 +158,7 @@
    "feed": "https://www.head-fi.org/forums/-/index.rss",
    "items": 50,
    "reviews": 1,
-   "new": 0,
+   "new": 1,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
    "feed": "https://www.headphonesty.com/feed/",
    "items": 24,
    "reviews": 2,
-   "new": 1,
+   "new": 0,
    "error": null
   }
  ]

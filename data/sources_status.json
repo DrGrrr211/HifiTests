@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:53:54Z",
+ "updated": "2026-12-04T23:15:24Z",
  "sources": [
   {
    "id": "hifide",
@@ -8,7 +8,7 @@
    "feed": "https://www.hifi.de/feed",
    "items": 100,
    "reviews": 9,
-   "new": 2,
+   "new": 0,
    "error": null
   },
   {
@@ -18,7 +18,7 @@
    "feed": "https://www.lowbeats.de/feed/",
    "items": 10,
    "reviews": 2,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -28,7 +28,7 @@
    "feed": "https://www.lite-magazin.de/feed/",
    "items": 10,
    "reviews": 2,
-   "new": 0,
+   "new": 1,
    "error": null
   },
   {
@@ -128,7 +128,7 @@
    "feed": "https://www.audiosciencereview.com/forum/index.php?forums/-/index.rss",
    "items": 20,
    "reviews": 6,
-   "new": 4,
+   "new": 1,
    "error": null
   },
   {
@@ -157,8 +157,8 @@
    "ok": true,
    "feed": "https://www.head-fi.org/forums/-/index.rss",
    "items": 50,
-   "reviews": 1,
-   "new": 1,
+   "reviews": 0,
+   "new": 0,
    "error": null
   },
   {

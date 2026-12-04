@@ -1,7 +1,51 @@
 {
-"updated": "2026-12-04T13:53:54Z",
-"count": 557,
+"updated": "2026-12-04T23:15:24Z",
+"count": 559,
 "reviews": [
+{
+"id": "b715c2d9baf536a6",
+"title": "SVS Ultra Bookshelf Speaker Review",
+"product": "SVS Ultra Bookshelf Speaker",
+"productKey": "svs ultra bookshelf speaker",
+"url": "https://www.audiosciencereview.com/forum/index.php?threads/svs-ultra-bookshelf-speaker-review.15055/",
+"source": "Audio Science Review",
+"sourceId": "asr",
+"lang": "en",
+"date": "2026-12-04T23:10:51Z",
+"category": "regallautsprecher",
+"brand": null,
+"priceEur": 929,
+"priceCurrency": "USD",
+"watt": null,
+"technology": [],
+"rating": null,
+"ratingRaw": null,
+"teaser": "This is a review and detailed measurements of the SVS Ultra 2-way Bookshelf speaker. It is on kind loan from a local member and costs US $999 for a pair on Amazon including Prime shipping. The sample I received has wood grain but what is on sale is glossy finish: There are dual …"
+},
+{
+"id": "c740a41ce58c1993",
+"title": "Volle Hörräume, starke Marken, spannende Entdeckungen: Die Düsseldorfer HIFi-Tage 2026",
+"product": "Volle Hörräume, starke Marken, spannende Entdeckungen",
+"productKey": "volle hörräume starke marken spannende entdeckungen",
+"url": "https://www.lite-magazin.de/2026/12/volle-hoerraeume-starke-marken-spannende-entdeckungen-die-duesseldorfer-hifi-tage-2026/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-04T17:00:19Z",
+"category": "vollverstaerker",
+"brand": null,
+"priceEur": null,
+"priceCurrency": null,
+"watt": 1300,
+"technology": [
+"Kabellos",
+"Koaxial",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
 {
 "id": "9b420d657a6deefb",
 "title": "Buckeye NCx252MP 6-Ch Amp Review",

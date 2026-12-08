@@ -1,7 +1,49 @@
 {
-"updated": "2026-12-07T15:15:57Z",
-"count": 582,
+"updated": "2026-12-08T05:00:45Z",
+"count": 584,
 "reviews": [
+{
+"id": "ea7d6c9108e4687b",
+"title": "Matrix Audio mini-i 4 Streamer Review",
+"product": "Matrix Audio mini-i 4 Streamer",
+"productKey": "matrix audio mini i 4 streamer",
+"url": "https://www.audiosciencereview.com/forum/index.php?threads/matrix-audio-mini-i-4-streamer-review.49332/",
+"source": "Audio Science Review",
+"sourceId": "asr",
+"lang": "en",
+"date": "2026-12-08T04:53:14Z",
+"category": "streamer",
+"brand": "Matrix Audio",
+"priceEur": 604,
+"priceCurrency": "USD",
+"watt": null,
+"technology": [
+"Koaxial"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "This is a review and detailed measurements of the Matrix Audio mini-i 4 streamer, balanced DAC and preamplifier. It was sent to me by Shenzehenaudio and costs US $649. I am neutral on the look of the unit. The only button for power is on top. The front panel is touch sensitive …"
+},
+{
+"id": "3fa2482ff05dbfc2",
+"title": "Ascend Acoustics Sierra LX Review",
+"product": "Ascend Acoustics Sierra LX",
+"productKey": "ascend acoustics sierra lx",
+"url": "https://www.audiosciencereview.com/forum/index.php?threads/ascend-acoustics-sierra-lx-review.47294/",
+"source": "Audio Science Review",
+"sourceId": "asr",
+"lang": "en",
+"date": "2026-12-08T04:18:41Z",
+"category": "lautsprecher",
+"brand": "Klipsch",
+"priceEur": 1395,
+"priceCurrency": "USD",
+"watt": null,
+"technology": [],
+"rating": null,
+"ratingRaw": null,
+"teaser": "The LX's arrived yesterday and I have listened to them for a good 4 hours. Definitely not enough time to really bring out what these are capable of, but nonetheless, I am impressed. They are large for bookshelf speakers, each one is about 20 pounds and hasabout 14.25 inches of …"
+},
 {
 "id": "b428b236242cc87f",
 "title": "Kicker KEY200.4 Car Amp Review",

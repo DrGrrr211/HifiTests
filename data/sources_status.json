@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:39:46Z",
+ "updated": "2026-12-11T20:49:53Z",
  "sources": [
   {
    "id": "hifide",
@@ -7,8 +7,8 @@
    "ok": true,
    "feed": "https://www.hifi.de/feed",
    "items": 100,
-   "reviews": 8,
-   "new": 0,
+   "reviews": 9,
+   "new": 1,
    "error": null
   },
   {
@@ -28,7 +28,7 @@
    "feed": "https://www.lite-magazin.de/feed/",
    "items": 10,
    "reviews": 2,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -48,7 +48,7 @@
    "feed": "https://www.hifitest.de/rss/tests",
    "items": 30,
    "reviews": 30,
-   "new": 0,
+   "new": 1,
    "error": null
   },
   {
@@ -74,12 +74,12 @@
   {
    "id": "fidelity",
    "name": "FIDELITY",
-   "ok": false,
-   "feed": null,
-   "items": 0,
-   "reviews": 0,
-   "new": 0,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "feed": "https://www.fidelity-magazin.de/feed/",
+   "items": 10,
+   "reviews": 1,
+   "new": 1,
+   "error": null
   },
   {
    "id": "hifiundmusik",
@@ -97,8 +97,8 @@
    "ok": true,
    "feed": "https://www.whathifi.com/feeds/all",
    "items": 50,
-   "reviews": 5,
-   "new": 0,
+   "reviews": 7,
+   "new": 3,
    "error": null
   },
   {
@@ -107,8 +107,8 @@
    "ok": true,
    "feed": "https://www.stereophile.com/rss.xml",
    "items": 10,
-   "reviews": 0,
-   "new": 0,
+   "reviews": 1,
+   "new": 1,
    "error": null
   },
   {
@@ -124,12 +124,12 @@
   {
    "id": "asr",
    "name": "Audio Science Review",
-   "ok": true,
-   "feed": "https://www.audiosciencereview.com/forum/index.php?forums/-/index.rss",
-   "items": 20,
-   "reviews": 7,
-   "new": 4,
-   "error": null
+   "ok": false,
+   "feed": null,
+   "items": 0,
+   "reviews": 0,
+   "new": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "darko",
@@ -168,7 +168,7 @@
    "feed": "https://www.headphonesty.com/feed/",
    "items": 24,
    "reviews": 2,
-   "new": 1,
+   "new": 0,
    "error": null
   }
  ]

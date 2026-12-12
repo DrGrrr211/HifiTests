@@ -1,7 +1,100 @@
 {
-"updated": "2026-12-11T20:49:53Z",
-"count": 609,
+"updated": "2026-12-12T19:37:43Z",
+"count": 613,
 "reviews": [
+{
+"id": "c5d6ab78c21748b2",
+"title": "How to watch UFC 335 — live stream Oliveira vs Lopes online from anywhere",
+"product": "How to watch UFC 335",
+"productKey": "how to watch ufc 335",
+"url": "https://www.whathifi.com/streaming-entertainment/how-to-watch-ufc-335",
+"source": "What Hi-Fi?",
+"sourceId": "whathifi",
+"lang": "en",
+"date": "2026-12-12T19:00:00Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 35,
+"priceCurrency": "GBP",
+"watt": null,
+"technology": [
+"Kabellos",
+"Planarmagnetisch"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Watch UFC 335 live streams The UFC returns to T-Mobile Arena in Las Vegas for its final numbered event of 2026, with UFC 335 featuring an exciting lineup. Charles Oliveira defends his BMF title against fellow Brazilian Diego Lopes in the main event, while former two-division …"
+},
+{
+"id": "bf3605aeda50096e",
+"title": "Test Apple HomePod + HomePod mini 2 im Surround-Set: Apple entdeckt den Rückraum",
+"product": "Test Apple HomePod + HomePod mini 2 im Surround-Set",
+"productKey": "test apple homepod + homepod mini 2 im surround set",
+"url": "https://www.lowbeats.de/test-apple-homepod-homepod-mini-2-im-surround-set-apple-entdeckt-den-rueckraum/",
+"source": "LowBeats",
+"sourceId": "lowbeats",
+"lang": "de",
+"date": "2026-12-12T18:00:48Z",
+"category": "lautsprecher",
+"brand": "Apple",
+"priceEur": 1485,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos",
+"Röhre"
+],
+"rating": 92,
+"ratingRaw": "4.6/5",
+"teaser": "Hinten ist nicht wichtig. So galt es bisher, auch bei Apple. Die Rear-Informationen bei einem Multikanal-Setup werden einfach von den Frontlautsprechern generiert, erzaubert, getrickst. Das ist elegant – bis zu …"
+},
+{
+"id": "87357dd05046c99a",
+"title": "SUPRA Cables: 50 Jahre „No-Nonsense“-Design: Jörgen Wahlberg im Interview",
+"product": "SUPRA Cables",
+"productKey": "supra cables",
+"url": "https://www.lite-magazin.de/2026/12/supra-cables-50-jahre-no-nonsense-design-joergen-wahlberg-im-interview/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-12T17:00:21Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 1976,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos",
+"Offen",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
+{
+"id": "aa1b0a305914bf4e",
+"title": "Is Fury vs Joshua free on Netflix tonight? Is it on Sky?",
+"product": "Is Fury vs Joshua free on Netflix tonight? Is it on Sky?",
+"productKey": "is fury vs joshua free on netflix tonight is it on sky",
+"url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/is-fury-vs-aj-free-on-netflix-tonight",
+"source": "What Hi-Fi?",
+"sourceId": "whathifi",
+"lang": "en",
+"date": "2026-12-11T22:07:40Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 23,
+"priceCurrency": "USD",
+"watt": null,
+"technology": [
+"Kabellos",
+"Planarmagnetisch"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Two British heavyweights. A Welsh rugby stadium. One dosser. But who’ll raise a glove in victory tonight: Tyson Fury or Anthony Joshua? And can you watch Fury v Joshua free on Netflix? The ring walks are expected at 1am GMT, though they could slip by half an hour depending on …"
+},
 {
 "id": "acaaaac2b11b8c8c",
 "title": "How to watch Tyson Fury vs Anthony Joshua online — stream the battle of the Brits from anywhere",

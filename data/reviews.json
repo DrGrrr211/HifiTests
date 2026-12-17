@@ -1,7 +1,56 @@
 {
-"updated": "2026-12-17T10:57:28Z",
-"count": 641,
+"updated": "2026-12-17T20:34:01Z",
+"count": 643,
 "reviews": [
+{
+"id": "298f05fe4a8b5303",
+"title": "Piega Premium 40 Jubilee – Festtagsstimmung im Wohnzimmer",
+"product": "Piega Premium 40 Jubilee",
+"productKey": "piega premium 40 jubilee",
+"url": "https://www.lite-magazin.de/2026/12/piega-premium-40-jubilee-festtagsstimmung-im-wohnzimmer/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-17T17:00:21Z",
+"category": "lautsprecher",
+"brand": "Piega",
+"priceEur": 8000,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Bändchen",
+"Horn",
+"Kabellos",
+"Planarmagnetisch",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
+{
+"id": "6282139304cb378e",
+"title": "Samsung S99H vs LG G6: which flagship OLED TV should you buy?",
+"product": "Samsung S99H vs LG G6",
+"productKey": "samsung s99h vs lg g6",
+"url": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-s99h-vs-lg-g6-which-flagship-oled-tv-should-you-buy",
+"source": "What Hi-Fi?",
+"sourceId": "whathifi",
+"lang": "en",
+"date": "2026-12-17T11:44:11Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 3860,
+"priceCurrency": "GBP",
+"watt": null,
+"technology": [
+"Kabellos",
+"Planarmagnetisch"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Samsung S99H The Samsung combines spectacular brightness and contrast with unusually mature picture processing. It costs more and digs up less shadow detail than the LG, but its more lifelike colours, stronger sound, and show-stopping design make it the better TV overall. Pros …"
+},
 {
 "id": "1a0bbec53a0dd923",
 "title": "Hi-Fi Speakers Once Challenged Live Musicians at Carnegie Hall in a Listening Test, but One Instrument Gave Them Away",

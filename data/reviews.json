@@ -1,7 +1,52 @@
 {
-"updated": "2026-12-17T20:34:01Z",
-"count": 643,
+"updated": "2026-12-18T10:32:04Z",
+"count": 645,
 "reviews": [
+{
+"id": "0b316212522f1d0f",
+"title": "Shure KSE1500 Review - Shure KSE1500 Sound Isolating Electrostatic Earphones",
+"product": "Shure KSE1500",
+"productKey": "shure kse1500",
+"url": "https://www.head-fi.org/threads/shure-kse1500-review-shure-kse1500-sound-isolating-electrostatic-earphones.785377/",
+"source": "Head-Fi",
+"sourceId": "headfi",
+"lang": "en",
+"date": "2026-12-18T07:57:11Z",
+"category": "inear",
+"brand": "Shure",
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [
+"Elektrostatisch"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "NOTE: If you can't see the embedded video above, please CLICK HERE to see the video. Produced by Joseph Cwik and Jude Mansilla ​ In this episode of Head-Fi TV we give you a first look at the new Shure KSE1500 Sound Isolating Electrostatic Earphone System being launched in Tokyo …"
+},
+{
+"id": "9d57dafad79e426e",
+"title": "Beyerdynamic Gaming-Headsets MMX 100 und MMX 150 Wireless im Test",
+"product": "Beyerdynamic Gaming-Headsets MMX 100 und MMX 150 Wireless",
+"productKey": "beyerdynamic gaming headsets mmx 100 mmx 150 wireless",
+"url": "https://www.stereo.de/test/beyerdynamic-gaming-headsets-mmx-100-und-mmx-150-wireless-im-test/",
+"source": "STEREO (online)",
+"sourceId": "stereo",
+"lang": "de",
+"date": "2026-12-18T07:00:00Z",
+"category": "sonstiges",
+"brand": "Beyerdynamic",
+"priceEur": 179,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Geschlossen",
+"Kabellos"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
 {
 "id": "298f05fe4a8b5303",
 "title": "Piega Premium 40 Jubilee – Festtagsstimmung im Wohnzimmer",

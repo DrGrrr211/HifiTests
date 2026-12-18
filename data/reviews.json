@@ -1,7 +1,120 @@
 {
-"updated": "2026-12-18T10:32:04Z",
-"count": 645,
+"updated": "2026-12-18T20:31:12Z",
+"count": 650,
 "reviews": [
+{
+"id": "035dee65a234544f",
+"title": "Schmitt.Media & Clarisys Audio: Wenn Leidenschaft auf außergewöhnlichen Klang trifft",
+"product": "Schmitt.Media & Clarisys Audio",
+"productKey": "schmitt media clarisys audio",
+"url": "https://www.lite-magazin.de/2026/12/schmitt-media-clarisys-audio-wenn-leidenschaft-auf-aussergewoehnlichen-klang-trifft/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-18T17:00:10Z",
+"category": "vor_endstufe",
+"brand": null,
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [
+"Elektrostatisch",
+"Kabellos",
+"Offen",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
+{
+"id": "f74577ee6277b4a8",
+"title": "RegaPlanar 6 RS Ania-Edition",
+"product": "RegaPlanar 6 RS Ania-Edition",
+"productKey": "regaplanar 6 rs ania edition",
+"url": "https://www.hifitest.de/test/plattenspieler/rega-planar-6-rs-ania-edition-25213",
+"source": "HiFi Test",
+"sourceId": "hifitest",
+"lang": "de",
+"date": "2026-12-18T14:16:49Z",
+"category": "tonabnehmer",
+"brand": "Rega",
+"priceEur": 2699,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Planarmagnetisch"
+],
+"rating": 100,
+"ratingRaw": "5.0/5",
+"teaser": "Ein Rundum-sorglos-Paket für anspruchsvolle Vinylfans: Rega bietet den Planar 6 RS in Kombination mit einem MC und einer passenden Phonovorstufe an."
+},
+{
+"id": "322537c60913eb14",
+"title": "Canton Vento 101 im Test – Back in Black",
+"product": "Canton Vento 101",
+"productKey": "canton vento 101",
+"url": "https://hifi.de/test/canton-vento-101-im-test-299161",
+"source": "hifi.de",
+"sourceId": "hifide",
+"lang": "de",
+"date": "2026-12-18T14:15:27Z",
+"category": "sonstiges",
+"brand": "Canton",
+"priceEur": 6000,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos"
+],
+"rating": 88,
+"ratingRaw": "8.8/10",
+"teaser": "Canton gönnt der neuen Vento-Serie eine schwarze Treiberbeschichtung und wölbt die Gehäuse weiter ein. Wie sich das auf den Klang auswirkt, testen wir an den Canton Vento 101."
+},
+{
+"id": "3688f1dbdac37de0",
+"title": "OLED vs. QLED – was ist der Unterschied, und ist Mini-LED besser?",
+"product": "OLED vs. QLED",
+"productKey": "oled vs qled",
+"url": "https://hifi.de/ratgeber/oled-qled-oder-mini-led-besser-10491",
+"source": "hifi.de",
+"sourceId": "hifide",
+"lang": "de",
+"date": "2026-12-18T13:42:21Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 600,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "OLED-, QLED- oder LED-TV – was ist die beste Wahl? Wir haben die Display der besten Fernseher verglichen!"
+},
+{
+"id": "8371183b7ef60937",
+"title": "Test: Loewe aura.pure",
+"product": "Loewe aura.pure",
+"productKey": "loewe aura pure",
+"url": "https://www.fidelity-online.de/loewe-aura-pure/",
+"source": "FIDELITY",
+"sourceId": "fidelity",
+"lang": "de",
+"date": "2026-12-18T11:43:38Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 250,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Geschlossen"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Espresso, Made in Germany Loewe eröffnete mit seinem Kaffee-Primus eine neue Genusswelt, zu der mittlerweile auch ein exklusiver Espresso-Vollautomat sowie ein Weinkühlschrank gehören. Vollständig in Kronach designt und entwickelt bereitete uns die aura.pure einen geradezu …"
+},
 {
 "id": "0b316212522f1d0f",
 "title": "Shure KSE1500 Review - Shure KSE1500 Sound Isolating Electrostatic Earphones",

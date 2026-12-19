@@ -1,7 +1,27 @@
 {
-"updated": "2026-12-18T20:31:12Z",
-"count": 650,
+"updated": "2026-12-19T10:00:56Z",
+"count": 651,
 "reviews": [
+{
+"id": "b7a9df1521fee1d4",
+"title": "Review: Violectric HPA V200 amp",
+"product": "Violectric HPA V200 amp",
+"productKey": "violectric hpa v200 amp",
+"url": "https://www.head-fi.org/threads/review-violectric-hpa-v200-amp.551173/",
+"source": "Head-Fi",
+"sourceId": "headfi",
+"lang": "en",
+"date": "2026-12-19T09:07:34Z",
+"category": "kopfhoererverstaerker",
+"brand": null,
+"priceEur": 930,
+"priceCurrency": "USD",
+"watt": null,
+"technology": [],
+"rating": null,
+"ratingRaw": null,
+"teaser": "INTRO I recently posted a review of the Violectric HPA V181 headphone amplifier. I found it to be a very nice product, driving all of my headphones exceptionally well and providing some stiff competition for other amps in the $1000 price range. This is part two of the review, …"
+},
 {
 "id": "035dee65a234544f",
 "title": "Schmitt.Media & Clarisys Audio: Wenn Leidenschaft auf außergewöhnlichen Klang trifft",

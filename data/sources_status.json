@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:00:56Z",
+ "updated": "2026-12-19T19:50:22Z",
  "sources": [
   {
    "id": "hifide",
@@ -18,7 +18,7 @@
    "feed": "https://www.lowbeats.de/feed/",
    "items": 10,
    "reviews": 1,
-   "new": 0,
+   "new": 1,
    "error": null
   },
   {

@@ -1,7 +1,50 @@
 {
-"updated": "2026-12-19T10:00:56Z",
-"count": 651,
+"updated": "2026-12-19T19:50:22Z",
+"count": 653,
 "reviews": [
+{
+"id": "7f156ffbd506ebc0",
+"title": "STAX SR-404 Signature Restoration — Detailed Teardown and Before/After Measurements",
+"product": "STAX SR-404 Signature Restoration",
+"productKey": "stax sr 404 signature restoration",
+"url": "https://www.head-fi.org/threads/stax-sr-404-signature-restoration-%E2%80%94-detailed-teardown-and-before-after-measurements.982243/",
+"source": "Head-Fi",
+"sourceId": "headfi",
+"lang": "en",
+"date": "2026-12-19T19:47:20Z",
+"category": "sonstiges",
+"brand": "Stax",
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Hi everyone! I recently acquired a used STAX SR-404 Signature and decided to give it a thorough restoration. Since detailed, high-resolution photographs of the internal construction of the older Lambda models seem to be relatively scarce online, I thought it would be worthwhile …"
+},
+{
+"id": "7f7fce6385380bef",
+"title": "Test Röhrenvollverstärker Fezz Audio Luna Mini EVO: der harte Kern",
+"product": "Test Röhrenvollverstärker Fezz Audio Luna Mini EVO",
+"productKey": "test röhrenvollverstärker fezz audio luna mini evo",
+"url": "https://www.lowbeats.de/test-roehrenvollverstaerker-fezz-luna-mini-evo-der-harte-kern/",
+"source": "LowBeats",
+"sourceId": "lowbeats",
+"lang": "de",
+"date": "2026-12-19T18:40:50Z",
+"category": "vollverstaerker",
+"brand": "Fezz",
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [
+"Röhre",
+"Class A"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Single Ended, Class A, zehn Watt. Klingt nach einem Röhrenverstärker für besinnliche Stunden. Doch der Fezz Luna Mini EVO hat mehr, will mehr, kann mehr. Und auch der Hersteller, Fezz …"
+},
 {
 "id": "b7a9df1521fee1d4",
 "title": "Review: Violectric HPA V200 amp",

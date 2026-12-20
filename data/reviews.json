@@ -1,7 +1,54 @@
 {
-"updated": "2026-12-20T10:07:04Z",
-"count": 653,
+"updated": "2026-12-20T20:02:52Z",
+"count": 655,
 "reviews": [
+{
+"id": "d05b36559fec1bb0",
+"title": "Hama TV-Lautsprecher – Mehr Hörkomfort und klare Stimmen beim Fernsehen",
+"product": "Hama TV-Lautsprecher",
+"productKey": "hama tv lautsprecher",
+"url": "https://www.lite-magazin.de/2026/12/hama-tv-lautsprecher-mehr-hoerkomfort-und-klare-stimmen-beim-fernsehen/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-20T17:00:19Z",
+"category": "aktivlautsprecher",
+"brand": null,
+"priceEur": null,
+"priceCurrency": null,
+"watt": 2,
+"technology": [
+"Breitbänder",
+"Kabellos",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
+{
+"id": "d81a93259a1caab9",
+"title": "Canton-Soundbars im Vergleich – welches Modell genau zu dir passt!",
+"product": "Canton-Soundbars",
+"productKey": "canton soundbars",
+"url": "https://hifi.de/beste/canton-soundbars-im-vergleich-welches-modell-genau-zu-dir-passt-299996",
+"source": "hifi.de",
+"sourceId": "hifide",
+"lang": "de",
+"date": "2026-12-20T11:39:21Z",
+"category": "sonstiges",
+"brand": "Canton",
+"priceEur": 1000,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos",
+"Koaxial"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Ob Soundbar oder Sounddeck, bei Canton bekommst du richtig viel geboten. Was genau und welches Modell zu dir passt, schlüsseln wir auf."
+},
 {
 "id": "7f156ffbd506ebc0",
 "title": "STAX SR-404 Signature Restoration — Detailed Teardown and Before/After Measurements",

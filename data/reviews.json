@@ -1,7 +1,49 @@
 {
-"updated": "2026-12-20T20:02:52Z",
-"count": 655,
+"updated": "2026-12-21T11:46:44Z",
+"count": 657,
 "reviews": [
+{
+"id": "2484ac8323ef13e6",
+"title": "OLED vs. QLED – was ist der Unterschied, und ist Mini-LED besser?",
+"product": "OLED vs. QLED",
+"productKey": "oled vs qled",
+"url": "https://hifi.de/ratgeber/oled-qled-oder-mini-led-was-ist-besser-10491",
+"source": "hifi.de",
+"sourceId": "hifide",
+"lang": "de",
+"date": "2026-12-21T09:54:21Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 600,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "OLED-, QLED- oder LED-TV – was ist die beste Wahl? Wir haben die Display der besten Fernseher verglichen!"
+},
+{
+"id": "6b00c72a5ab7b489",
+"title": "Transrotor Scala im Test: Plattenspieler mit eigener Acryl-Bühne",
+"product": "Transrotor Scala",
+"productKey": "transrotor scala",
+"url": "https://www.stereo.de/test/plattenspieler/transrotor-scala-im-test-plattenspieler-mit-eigener-acryl-buehne/",
+"source": "STEREO (online)",
+"sourceId": "stereo",
+"lang": "de",
+"date": "2026-12-21T07:00:00Z",
+"category": "plattenspieler",
+"brand": "Transrotor",
+"priceEur": 99,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
 {
 "id": "d05b36559fec1bb0",
 "title": "Hama TV-Lautsprecher – Mehr Hörkomfort und klare Stimmen beim Fernsehen",

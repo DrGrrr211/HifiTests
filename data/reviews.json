@@ -1,7 +1,49 @@
 {
-"updated": "2026-12-22T21:27:10Z",
-"count": 663,
+"updated": "2026-12-23T11:27:43Z",
+"count": 665,
 "reviews": [
+{
+"id": "5f2b4afddfa0c1ac",
+"title": "The Frame Pro 2026 im Test: Ist das Kunst oder kann das mehr?",
+"product": "The Frame Pro 2026",
+"productKey": "frame pro 2026",
+"url": "https://hifi.de/test/the-frame-pro-2026-test-300254",
+"source": "hifi.de",
+"sourceId": "hifide",
+"lang": "de",
+"date": "2026-12-23T07:13:49Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 3599,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos"
+],
+"rating": 86,
+"ratingRaw": "8.6/10",
+"teaser": "Die neue Version des \"Frame Pro\" von Samsung steht im HIFI.DE-Testlabor. Erfahre hier, was unser Test ergeben hat!"
+},
+{
+"id": "2708550d9b4dc8bd",
+"title": "Harbeth NLE-1 im Test: Britische Boxenlegende erstmals aktiv",
+"product": "Harbeth NLE-1",
+"productKey": "harbeth nle 1",
+"url": "https://www.stereo.de/test/harbeth-nle-1-im-test-britische-boxenlegende-erstmals-aktiv/",
+"source": "STEREO (online)",
+"sourceId": "stereo",
+"lang": "de",
+"date": "2026-12-23T07:00:00Z",
+"category": "lautsprecher",
+"brand": "Harbeth",
+"priceEur": 99,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
 {
 "id": "35a7f5a3627d9a18",
 "title": "Forte Ears Macbeth: Preview, Impressions & Measurements",

@@ -1,7 +1,54 @@
 {
-"updated": "2026-12-24T11:27:36Z",
-"count": 668,
+"updated": "2026-12-24T21:18:21Z",
+"count": 670,
 "reviews": [
+{
+"id": "b6a0c0d6945191a7",
+"title": "Kenwood KSA-DX1 – Kompakte Kraftquelle für Radio, Streaming und TV",
+"product": "Kenwood KSA-DX1",
+"productKey": "kenwood ksa dx1",
+"url": "https://www.lite-magazin.de/2026/12/kenwood-ksa-dx1-kompakte-kraftquelle-fuer-radio-streaming-und-tv/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-24T17:00:36Z",
+"category": "streaming_verstaerker",
+"brand": null,
+"priceEur": null,
+"priceCurrency": null,
+"watt": 100,
+"technology": [
+"Kabellos",
+"Offen",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
+{
+"id": "6d14fa73fb378d59",
+"title": "Jadis Ôde integrated amplifier Measurements",
+"product": "Jadis Ôde integrated amplifier",
+"productKey": "jadis de integrated amplifier",
+"url": "http://www.stereophile.com/content/jadis-%C3%B4de-integrated-amplifier-measurements",
+"source": "Stereophile",
+"sourceId": "stereophile",
+"lang": "en",
+"date": "2026-12-24T13:41:33Z",
+"category": "vollverstaerker",
+"brand": null,
+"priceEur": null,
+"priceCurrency": null,
+"watt": 1,
+"technology": [
+"Class A",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Jadis Ôde integrated amplifier Measurements John Atkinson Thu, 12/24/2026 - 05:41 Show Promo Image 0 0"
+},
 {
 "id": "d6c60faf2d4a1daf",
 "title": "This Amp TAMES the Tough SUSVARA! Matrix Audio NA-1 Review",

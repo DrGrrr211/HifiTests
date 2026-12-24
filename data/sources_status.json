@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:19:15Z",
+ "updated": "2026-12-24T11:27:36Z",
  "sources": [
   {
    "id": "hifide",
@@ -18,7 +18,7 @@
    "feed": "https://www.lowbeats.de/feed/",
    "items": 10,
    "reviews": 3,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -158,7 +158,7 @@
    "feed": "https://www.head-fi.org/forums/-/index.rss",
    "items": 50,
    "reviews": 2,
-   "new": 2,
+   "new": 0,
    "error": null
   },
   {
@@ -167,7 +167,7 @@
    "ok": true,
    "feed": "https://www.headphonesty.com/feed/",
    "items": 24,
-   "reviews": 3,
+   "reviews": 2,
    "new": 0,
    "error": null
   }

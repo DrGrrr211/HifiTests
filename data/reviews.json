@@ -1,7 +1,79 @@
 {
-"updated": "2026-12-25T11:30:04Z",
-"count": 673,
+"updated": "2026-12-25T21:18:59Z",
+"count": 676,
 "reviews": [
+{
+"id": "d481c807865958d9",
+"title": "Ein Jahr voller Klangmomente: Unsere HiFi- und High-End-Highlights 2026",
+"product": "Ein Jahr voller Klangmomente",
+"productKey": "ein jahr voller klangmomente",
+"url": "https://www.lite-magazin.de/2026/12/ein-jahr-voller-klangmomente-unsere-hifi-und-high-end-highlights-2026/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-25T17:00:25Z",
+"category": "subwoofer",
+"brand": null,
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [
+"Bändchen",
+"Horn",
+"Kabellos",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
+{
+"id": "520d1b3841f3007d",
+"title": "Audiovector R 5 Arreté loudspeaker Measurements",
+"product": "Audiovector R 5 Arreté loudspeaker",
+"productKey": "audiovector r 5 arret loudspeaker",
+"url": "http://www.stereophile.com/content/audiovector-r-5-arret%C3%A9-loudspeaker-measurements",
+"source": "Stereophile",
+"sourceId": "stereophile",
+"lang": "en",
+"date": "2026-12-25T14:09:18Z",
+"category": "lautsprecher",
+"brand": "Audiovector",
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [
+"Bändchen",
+"Kabellos",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Audiovector R 5 Arreté loudspeaker Measurements John Atkinson Fri, 12/25/2026 - 06:09 Show Promo Image 0 0"
+},
+{
+"id": "c292660bf69fd10b",
+"title": "How to watch Australia vs New Zealand 3rd Test: Live stream cricket for free from anywhere",
+"product": "How to watch Australia vs New Zealand 3rd Test",
+"productKey": "how to watch australia vs zealand 3rd test",
+"url": "https://www.whathifi.com/streaming-entertainment/how-to-watch/australia-vs-new-zealand-3rd-test-cricket-free",
+"source": "What Hi-Fi?",
+"sourceId": "whathifi",
+"lang": "en",
+"date": "2026-12-25T14:00:00Z",
+"category": "sonstiges",
+"brand": null,
+"priceEur": 29,
+"priceCurrency": "GBP",
+"watt": null,
+"technology": [
+"Kabellos",
+"Planarmagnetisch"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Watch Australia vs New Zealand 3rd Test live streams The iconic Boxing Day Test between Australia and New Zealand gets underway at the MCG, with the hosts looking to level the series. The Kiwis claimed a historic victory in Adelaide, taking a 1-0 lead and moving above Australia …"
+},
 {
 "id": "5f156de2fe6b728c",
 "title": "Masters of Classical Music - A Wyville Original Review Series",

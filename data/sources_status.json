@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:18:59Z",
+ "updated": "2026-12-26T10:57:56Z",
  "sources": [
   {
    "id": "hifide",
@@ -28,7 +28,7 @@
    "feed": "https://www.lite-magazin.de/feed/",
    "items": 10,
    "reviews": 3,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -97,7 +97,7 @@
    "ok": true,
    "feed": "https://www.whathifi.com/feeds/all",
    "items": 50,
-   "reviews": 5,
+   "reviews": 4,
    "new": 1,
    "error": null
   },
@@ -108,7 +108,7 @@
    "feed": "https://www.stereophile.com/rss.xml",
    "items": 10,
    "reviews": 2,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {

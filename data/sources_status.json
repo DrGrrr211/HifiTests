@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:57:56Z",
+ "updated": "2026-12-26T20:07:39Z",
  "sources": [
   {
    "id": "hifide",
@@ -27,8 +27,8 @@
    "ok": true,
    "feed": "https://www.lite-magazin.de/feed/",
    "items": 10,
-   "reviews": 3,
-   "new": 0,
+   "reviews": 4,
+   "new": 1,
    "error": null
   },
   {
@@ -98,7 +98,7 @@
    "feed": "https://www.whathifi.com/feeds/all",
    "items": 50,
    "reviews": 4,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {

@@ -1,7 +1,76 @@
 {
-"updated": "2026-12-27T11:08:42Z",
-"count": 678,
+"updated": "2026-12-27T20:39:50Z",
+"count": 681,
 "reviews": [
+{
+"id": "2942d684b69150c8",
+"title": "Radiant Acoustics Clarity 66 – High-End-Sound ohne High-End-Preis",
+"product": "Radiant Acoustics Clarity 66",
+"productKey": "radiant acoustics clarity 66",
+"url": "https://www.lite-magazin.de/2026/12/radiant-acoustics-clarity-66-high-end-sound-ohne-high-end-preis/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-27T17:00:31Z",
+"category": "standlautsprecher",
+"brand": null,
+"priceEur": 7998,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Bändchen",
+"Kabellos",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
+{
+"id": "09ba8c723e1e0ce6",
+"title": "Test Standbox B&W 804 D5: auf ihre Art einfach perfekt",
+"product": "Test Standbox B&W 804 D5",
+"productKey": "test standbox b w 804 d5",
+"url": "https://www.lowbeats.de/test-standbox-bw-804-d5-auf-ihre-art-einfach-perfekt/",
+"source": "LowBeats",
+"sourceId": "lowbeats",
+"lang": "de",
+"date": "2026-12-27T15:19:00Z",
+"category": "standlautsprecher",
+"brand": "Bowers & Wilkins",
+"priceEur": 18000,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos",
+"Röhre"
+],
+"rating": 92,
+"ratingRaw": "4.6/5",
+"teaser": "Man könnte sagen, dass 1993 mit der legendären Nautilus der zweite, sehr viel erfolgreichere Lebensabschnitt von B&W begann. Davor war B&W eine vor allem in UK gut angesehene, aber auch …"
+},
+{
+"id": "1f77f78ec134c4ba",
+"title": "Günstige Smart Speaker im Vergleich: Alexa und Gemini für 100 Euro",
+"product": "Günstige Smart Speaker",
+"productKey": "günstige smart speaker",
+"url": "https://hifi.de/beste/guenstige-smart-speaker-im-vergleich-alexa-und-gemini-fuer-100-euro-2-128620",
+"source": "hifi.de",
+"sourceId": "hifide",
+"lang": "de",
+"date": "2026-12-27T11:47:33Z",
+"category": "lautsprecher",
+"brand": null,
+"priceEur": 100,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Einige Smart Speaker erhältst du bereits für 100 Euro oder weniger. Welcher smarte Lautsprecher ist der richtige für dich?"
+},
 {
 "id": "01cd025cf26ed7b1",
 "title": "Dual Matte, Headshell, Zusatzgewicht – Phono-Zubehör fürs Performance-Plus",

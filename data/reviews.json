@@ -1,7 +1,101 @@
 {
-"updated": "2026-12-29T00:37:55Z",
-"count": 685,
+"updated": "2026-12-29T12:29:50Z",
+"count": 689,
 "reviews": [
+{
+"id": "e6a873cdabb913ab",
+"title": "VincentSA-32MK",
+"product": "VincentSA-32MK",
+"productKey": "vincentsa 32mk",
+"url": "https://www.hifitest.de/test/verstaerker-vorverstaerker/vincent-sa-32mk-25200",
+"source": "HiFi Test",
+"sourceId": "hifitest",
+"lang": "de",
+"date": "2026-12-29T09:13:37Z",
+"category": "vor_endstufe",
+"brand": "Vincent",
+"priceEur": 2100,
+"priceCurrency": "EUR",
+"watt": 35,
+"technology": [
+"Class A",
+"Kabellos",
+"Röhre"
+],
+"rating": 90,
+"ratingRaw": "4.5/5",
+"teaser": "Es gibt nicht so viele Dinge in meinem Leben, die ich bereue. Was aber dazugehört: Verkaufte Schallplatten und HiFi-Geräte. So hatte ich mal einen Vorverstärker namens Vincent SA-32. Und genau genommen habe ich die Trennung nie bereut. Bis jetzt."
+},
+{
+"id": "09adecfe115b7886",
+"title": "Test Kompaktboxen Edifier MR5 und Edifier S880DB MKII. Edifier-CTO Stanley Wen im Interview",
+"product": "Test Kompaktboxen Edifier MR5 und Edifier S880DB MKII. Edifier-CTO Stanley Wen im Intervie",
+"productKey": "test kompaktboxen edifier mr5 edifier s880db mkii edifier cto stanley wen im intervie",
+"url": "https://www.lowbeats.de/test-kompaktboxen-edifier-mr5-und-edifier-s880db-mkii-edifier-cto-stanley-wen-im-interview/",
+"source": "LowBeats",
+"sourceId": "lowbeats",
+"lang": "de",
+"date": "2026-12-29T09:09:32Z",
+"category": "regallautsprecher",
+"brand": "Edifier",
+"priceEur": 300,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Bändchen",
+"Kabellos",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Edifier. Der Firmenname dürfte den meisten HiFi-Fans in diesen Breiten eher weniger geläufig sein. Dabei gibt es die Firma aus Peking bereits seit 1996. Lange waren sie als Auftragshersteller und …"
+},
+{
+"id": "a81a87060473f80d",
+"title": "Test: Kompakter aktiver 3-Wege-Studiomonitor Edifier MR5",
+"product": "Kompakter aktiver 3-Wege-Studiomonitor Edifier MR5",
+"productKey": "kompakter aktiver 3 wege studiomonitor edifier mr5",
+"url": "https://www.lowbeats.de/test-kompakter-studiomonitor-edifier-mr5/",
+"source": "LowBeats",
+"sourceId": "lowbeats",
+"lang": "de",
+"date": "2026-12-29T08:50:01Z",
+"category": "regallautsprecher",
+"brand": "Edifier",
+"priceEur": 249,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos",
+"Röhre"
+],
+"rating": 90,
+"ratingRaw": "4.5/5",
+"teaser": "Was macht eigentlich einen Studiomonitor im Vergleich zu einem Hifi-Lautsprecher aus? Er wird in aller Regel aktiv betrieben, hat fürs Studio erforderliche symmetrische Eingänge, ist für eine neutrale, tendenziell homogene …"
+},
+{
+"id": "72325495b1d3b3db",
+"title": "Test: Aktiver Hifi-Lautsprecher Edifier S880DB MKII",
+"product": "Aktiver Hifi-Lautsprecher Edifier S880DB MKII",
+"productKey": "aktiver hifi lautsprecher edifier s880db mkii",
+"url": "https://www.lowbeats.de/test-aktiver-hifi-lautsprecher-edifier-s880db-mkii/",
+"source": "LowBeats",
+"sourceId": "lowbeats",
+"lang": "de",
+"date": "2026-12-29T08:49:39Z",
+"category": "regallautsprecher",
+"brand": "Edifier",
+"priceEur": 300,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos",
+"Röhre"
+],
+"rating": 90,
+"ratingRaw": "4.5/5",
+"teaser": "Der aktive HiFi-Lautsprecher Edifier S880DB MKII ist schon etwas ungewöhnlich. Zum einen ist er mit einer Front von 14,5 x 23,7 Zentimetern kaum größer als eine Postkarte. Das Design mit …"
+},
 {
 "id": "a4e01ecc1ed175ab",
 "title": "Pro-Ject Debut Carbon The Original im Test: Klassiker in Neuauflage",

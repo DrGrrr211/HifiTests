@@ -1,7 +1,34 @@
 {
-"updated": "2026-12-28T13:02:22Z",
-"count": 684,
+"updated": "2026-12-29T00:37:55Z",
+"count": 685,
 "reviews": [
+{
+"id": "a4e01ecc1ed175ab",
+"title": "Pro-Ject Debut Carbon The Original im Test: Klassiker in Neuauflage",
+"product": "Pro-Ject Debut Carbon The Original",
+"productKey": "pro ject debut carbon original",
+"url": "https://hifi.de/test/pro-ject-debut-carbon-the-original-test-299181",
+"source": "hifi.de",
+"sourceId": "hifide",
+"lang": "de",
+"date": "2026-12-28T15:23:59Z",
+"category": "sonstiges",
+"brand": "Pro-Ject",
+"priceEur": 599,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Class A",
+"Class D",
+"Kabellos",
+"Koaxial",
+"Offen",
+"Planarmagnetisch"
+],
+"rating": 83,
+"ratingRaw": "8.3/10",
+"teaser": "Teller aus Stahl, Drehzahlwechsel per Hand: Der Debut Carbon The Original lässt die spartanische Seele der alten Debuts wieder aufleben. Dem Klang scheint das keineswegs zu schaden."
+},
 {
 "id": "66e36bd7555e1733",
 "title": "Eversolo DMP-A8 Master Gen 2",

@@ -1,7 +1,35 @@
 {
-"updated": "2026-12-29T12:29:50Z",
-"count": 689,
+"updated": "2026-12-29T22:13:16Z",
+"count": 690,
 "reviews": [
+{
+"id": "0bbda92a090a3433",
+"title": "Canor Crius H5S – Drei auf einen Streich",
+"product": "Canor Crius H5S",
+"productKey": "canor crius h5s",
+"url": "https://www.lite-magazin.de/2026/12/canor-crius-h5s-drei-auf-einen-streich/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-29T17:00:52Z",
+"category": "kopfhoererverstaerker",
+"brand": null,
+"priceEur": 1899,
+"priceCurrency": "EUR",
+"watt": 4,
+"technology": [
+"Class A",
+"Class D",
+"Kabellos",
+"Koaxial",
+"Offen",
+"Planarmagnetisch",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
 {
 "id": "e6a873cdabb913ab",
 "title": "VincentSA-32MK",

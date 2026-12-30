@@ -1,7 +1,51 @@
 {
-"updated": "2026-12-29T22:13:16Z",
-"count": 690,
+"updated": "2026-12-30T11:51:57Z",
+"count": 692,
 "reviews": [
+{
+"id": "1d613cb9f540b745",
+"title": "Audio Note (UK) Oto Phono PP",
+"product": "Audio Note (UK) Oto Phono PP",
+"productKey": "audio note uk oto phono pp",
+"url": "https://www.fidelity-online.de/https-www-fidelity-online-de-audio-note-oto-phono-pp/",
+"source": "FIDELITY",
+"sourceId": "fidelity",
+"lang": "de",
+"date": "2026-12-30T09:27:44Z",
+"category": "vollverstaerker",
+"brand": null,
+"priceEur": 5000,
+"priceCurrency": "EUR",
+"watt": 9,
+"technology": [
+"Class A",
+"Geschlossen",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Audio Note (UK) Oto Phono PP Anruf aus der Redaktion. Die Stimme am Hörer verkündet mir, dass sie Nachrichten für mich habe. „Die schlechte zuerst: Das vorgesehene Gerät steht leider nicht zur Verfügung. Die gute Nachricht: Wir haben einen Vollverstärker von Audio Note für dich. …"
+},
+{
+"id": "612e4354a9247160",
+"title": "Perlisten R18s im Test: THX-Subwoofer, der durch Mark und Bein geht",
+"product": "Perlisten R18s",
+"productKey": "perlisten r18s",
+"url": "https://www.stereo.de/test/lautsprecher/subwoofer/perlisten-r18s-im-test-thx-subwoofer-der-durch-mark-und-bein-geht/",
+"source": "STEREO (online)",
+"sourceId": "stereo",
+"lang": "de",
+"date": "2026-12-30T07:00:00Z",
+"category": "subwoofer",
+"brand": "Perlisten",
+"priceEur": 99,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
 {
 "id": "0bbda92a090a3433",
 "title": "Canor Crius H5S – Drei auf einen Streich",

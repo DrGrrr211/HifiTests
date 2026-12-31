@@ -1,7 +1,80 @@
 {
-"updated": "2026-12-31T12:17:58Z",
-"count": 692,
+"updated": "2026-12-31T21:52:06Z",
+"count": 695,
 "reviews": [
+{
+"id": "0f263cad0e70adb8",
+"title": "Quad 3 & Quad 3CDT – Modernes von damals",
+"product": "Quad 3 & Quad 3CDT",
+"productKey": "quad 3 quad 3cdt",
+"url": "https://www.lite-magazin.de/2026/12/quad-3-quad-3cdt-modernes-von-damals/",
+"source": "lite magazin",
+"sourceId": "lite",
+"lang": "de",
+"date": "2026-12-31T17:00:23Z",
+"category": "kopfhoererverstaerker",
+"brand": "Quad",
+"priceEur": 1500,
+"priceCurrency": "EUR",
+"watt": 65,
+"technology": [
+"Class A",
+"Class D",
+"Kabellos",
+"Koaxial",
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": ""
+},
+{
+"id": "975f706b51b3f697",
+"title": "Cambridge Audio L/R X streaming loudspeaker system Measurements",
+"product": "Cambridge Audio L/R X streaming loudspeaker system",
+"productKey": "cambridge audio l r x streaming loudspeaker system",
+"url": "http://www.stereophile.com/content/cambridge-audio-lr-x-streaming-loudspeaker-system-measurements",
+"source": "Stereophile",
+"sourceId": "stereophile",
+"lang": "en",
+"date": "2026-12-31T13:56:14Z",
+"category": "lautsprecher",
+"brand": "Cambridge Audio",
+"priceEur": null,
+"priceCurrency": null,
+"watt": null,
+"technology": [
+"Röhre"
+],
+"rating": null,
+"ratingRaw": null,
+"teaser": "Cambridge Audio L/R X streaming loudspeaker system Measurements John Atkinson Thu, 12/31/2026 - 05:56 Show Promo Image 0 0"
+},
+{
+"id": "027dad8f7d3c63c7",
+"title": "Test Aktiv-Koax-Speaker Progressive Audio Extreme I Aktiv Signature",
+"product": "Test Aktiv-Koax-Speaker Progressive Audio Extreme I Aktiv Signature",
+"productKey": "test aktiv koax speaker progressive audio extreme i aktiv signature",
+"url": "https://www.lowbeats.de/test-aktiv-koax-speaker-progressive-audio-extreme-i-aktiv-signature/",
+"source": "LowBeats",
+"sourceId": "lowbeats",
+"lang": "de",
+"date": "2026-12-31T12:48:59Z",
+"category": "regallautsprecher",
+"brand": null,
+"priceEur": 7800,
+"priceCurrency": "EUR",
+"watt": null,
+"technology": [
+"Kabellos",
+"Koaxial",
+"Offen",
+"Röhre"
+],
+"rating": 88,
+"ratingRaw": "4.4/5",
+"teaser": "Auf den Norddeutschen HiFi Tagen 2025 gab es zwar schon die Million-Euro-Anlage aus dem Hause Audio Reference, die standesgemäß im Ballsaal des noblen Le-Meridien-Hotels auftrat. Doch der eigentliche Star der …"
+},
 {
 "id": "1d613cb9f540b745",
 "title": "Audio Note (UK) Oto Phono PP",
